@@ -51,6 +51,12 @@ Dengue severity and NS1 classification on clinical and hematological records fro
 
 `scikit-learn` `XGBoost` `Hugging Face Transformers` `BioBERT` `ClinicalBERT` `Healthcare AI`
 
+### 🧠 [TAL-GRN: Topology-Adaptive Learning Graph Refinement Network](https://github.com/Afran-zero/TAL_GRN)
+
+Developed a graph-based deep learning framework for 40-class image classification by integrating pretrained ResNet-50 feature extraction with Graph Neural Networks (GNNs). Introduced adaptive neighborhood selection, learnable edge weights, and periodic graph refinement to dynamically improve relationships between image samples. Achieved **86.12% accuracy**, outperforming the GCN baseline by **2.92 percentage points**. Evaluated performance across 40 classes, with 31 classes achieving recall of at least 0.80.
+
+`Python` `PyTorch` `ResNet-50` `PyTorch Geometric` `Graph Neural Networks` `Deep Learning` `Computer Vision`
+
 ---
 
 ## 🛠️ Tech Stack
