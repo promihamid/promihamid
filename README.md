@@ -25,6 +25,15 @@
 
 ---
 
+## 📚 Publications
+
+**Benchmarking Large Language Models Against Classical Machine Learning for Undergraduate Academic Performance Prediction**
+
+- **Conference:** IEEE ICCIT 2026
+- **Status:** Selected for Oral Presentation
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🔐 [Learned Eavesdropping on Entanglement-Based QKD](https://github.com/promihamid/qkd-qbac)
